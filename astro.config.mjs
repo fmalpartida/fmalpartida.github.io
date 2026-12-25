@@ -31,6 +31,7 @@ export default defineConfig({
           items: [
             { label: 'Try the web app', link: app, attrs: { target: '_blank', rel: 'noopener' } },
             { label: 'Download for desktop', link: `${repo}/releases/latest`, attrs: { target: '_blank', rel: 'noopener' } },
+            { label: 'Support with PayPal', link: 'https://paypal.me/pacomalpartida', attrs: { target: '_blank', rel: 'noopener' } },
           ],
         },
         { label: 'User guide', items: [{ autogenerate: { directory: 'guide' } }] },
