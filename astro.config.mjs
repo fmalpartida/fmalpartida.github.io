@@ -17,7 +17,10 @@ export default defineConfig({
       logo: { src: './src/assets/logo.svg' },
       favicon: '/favicon.svg',
       customCss: ['./src/styles/custom.css'],
-      social: [{ icon: 'github', label: 'GitHub', href: repo }],
+      social: [
+        { icon: 'heart', label: 'Support with PayPal', href: 'https://paypal.me/pacomalpartida' },
+        { icon: 'github', label: 'GitHub', href: repo },
+      ],
       head: [
         { tag: 'meta', attrs: { property: 'og:image', content: `${site}/og-image.png?v=2` } },
         { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },

@@ -35,9 +35,15 @@ hero:
     - text: Read the guide
       link: /guide/overview/
       variant: minimal
+    - text: Support with PayPal
+      link: https://paypal.me/pacomalpartida
+      icon: heart
+      variant: minimal
+      attrs:
+        class: support-action
 ---
 
-import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import { Aside, Card, CardGrid, LinkButton, LinkCard } from '@astrojs/starlight/components';
 
 Runs in your browser with no account or installation, or as a desktop app for Windows, macOS and Linux. Your data stays on your device.
 
@@ -88,6 +94,12 @@ Each step feeds the next: set up your components, build and develop loads, press
   </Card>
 </CardGrid>
 
+<Aside type="tip" title="Support Reloading Tracker">
+If Reloading Tracker has saved you time at the bench or helped you replace a spreadsheet, consider buying a coffee with PayPal. It supports the new features and bug fixes that keep the app improving.
+
+<LinkButton href="https://paypal.me/pacomalpartida" icon="heart" iconPlacement="start" class="support-button">Buy a coffee with PayPal</LinkButton>
+</Aside>
+
 ## Questions
 
 **Do I need an account?**
@@ -116,9 +128,3 @@ No. Example charges are for illustration only. Always build loads from published
   <LinkCard title="Read the user guide" description="Every tab explained, step by step." href="/guide/overview/" />
   <LinkCard title="Ask a question or suggest a feature" description="Join the discussion on GitHub." href="https://github.com/fmalpartida/reloading-tracker/discussions" />
 </CardGrid>
-
-## Support Reloading Tracker
-
-If Reloading Tracker has saved you time at the bench or helped you replace a spreadsheet, consider [buying a coffee with PayPal](https://paypal.me/pacomalpartida). It supports the new features and bug fixes that keep the app improving.
-
-[![Support via PayPal](https://img.shields.io/badge/Donate-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/pacomalpartida)

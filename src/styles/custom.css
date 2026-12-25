@@ -22,3 +22,8 @@
   border-radius: 0.5rem;
   margin-block: 0.5rem 0.75rem;
 }
+
+/* Support links: a red heart, so the donation stands out without shouting. */
+a[href^="https://paypal.me/"] svg { color: #e0245e; }
+.support-button { margin-top: 0.5rem; }
+.hero .support-action svg { color: #e0245e; }

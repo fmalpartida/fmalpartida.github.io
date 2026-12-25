@@ -141,11 +141,11 @@ const firstParagraph = (md) =>
 const yaml = (s) => JSON.stringify(s ?? '');
 
 // Closing note on every guide page, as in the README.
-const SUPPORT_NOTE = `---
-
+const SUPPORT_NOTE = `:::tip[Support Reloading Tracker]
 If Reloading Tracker has saved you time at the bench or helped you replace a spreadsheet, consider [buying a coffee with PayPal](https://paypal.me/pacomalpartida). It supports the new features and bug fixes that keep the app improving.
 
-[![Support via PayPal](https://img.shields.io/badge/Donate-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/pacomalpartida)`;
+[![Support via PayPal](https://img.shields.io/badge/Donate-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/pacomalpartida)
+:::`;
 
 const SAFETY_ASIDE = `:::caution[Do not use the load data shown in this guide]
 Charges, bullet weights and lengths in screenshots and examples are for illustration only. Always use published data from powder and bullet makers or a reloading manual. [Read the safety notice](/guide/safety/).
