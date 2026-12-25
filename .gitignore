@@ -1,0 +1,12 @@
+# build output
+dist/
+.astro/
+node_modules/
+
+# generated from the reloading-tracker README by scripts/sync-guide.mjs
+src/content/docs/guide/
+public/images/
+
+.DS_Store
+npm-debug.log*
+.env*

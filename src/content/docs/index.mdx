@@ -1,0 +1,120 @@
+---
+title: Reloading Tracker
+description: Reloading app for handloaders. Track components and loads, work up charges, log pressing sessions with lot labels, import chronograph data, analyze targets and see cost per round. Web and desktop.
+template: splash
+editUrl: false
+head:
+  - tag: title
+    content: 'Reloading Tracker: Reloading App & Load Log for Handloaders'
+  - tag: script
+    attrs:
+      type: application/ld+json
+    content: >-
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Reloading Tracker",
+      "applicationCategory":"UtilitiesApplication","operatingSystem":"Web, Windows, macOS, Linux",
+      "url":"https://fmalpartida.github.io/","installUrl":"https://github.com/fmalpartida/reloading-tracker/releases/latest",
+      "image":"https://fmalpartida.github.io/og-image.png?v=2",
+      "description":"Reloading app for handloaders: components library, load editor with cost per round, charge workup for load development, reloading journal with lot numbers, printable lot labels, range log with direct chronograph imports, and target analysis.",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+      "sameAs":["https://github.com/fmalpartida/reloading-tracker"]}
+hero:
+  title: The reloading app from the bench to the range
+  tagline: Keep your components and loads in one place, work up charges, log every pressing session with its own lot number, print box labels, import chronograph data, analyze targets and see what every round costs.
+  image:
+    file: ../../assets/logo.svg
+    alt: Reloading Tracker logo
+  actions:
+    - text: Try it in your browser
+      link: https://fmalpartida.github.io/reloading-tracker/
+      icon: right-arrow
+      variant: primary
+    - text: Download for desktop
+      link: https://github.com/fmalpartida/reloading-tracker/releases/latest
+      icon: external
+      variant: secondary
+    - text: Read the guide
+      link: /guide/overview/
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+Runs in your browser with no account or installation, or as a desktop app for Windows, macOS and Linux. Your data stays on your device.
+
+## How it works
+
+![Reloading Tracker workflow: components, ammo, journal and lot labels at the bench; range log, targets, performance and cost tools at the range](/images/workflow.svg)
+
+Each step feeds the next: set up your components, build and develop loads, press and label lots, log range sessions and targets, then compare the results to choose what to press next.
+
+## One screen for each step
+
+<CardGrid>
+  <Card title="Component inventory" icon="seti:db">
+    ![My Components: powders grouped with price, stock on hand and lot](/images/highlight-components.png)
+    Add your powders, primers, bullets and brass once, with what you paid and how much you have on hand. Shotshell hulls, wads, shot and slugs too. [Components guide](/guide/components/)
+  </Card>
+  <Card title="Loads with cost per round" icon="pencil">
+    ![Load editor next to a live cost-per-round preview](/images/highlight-ammo.png)
+    Build each load from your components. The live preview shows the cost per round as you type. [My Ammo guide](/guide/my-ammo/)
+  </Card>
+  <Card title="Charge workup for load development" icon="random">
+    ![Charge ladder table with velocity and group size charted against charge](/images/highlight-workup.png)
+    Plan a charge ladder, press it, shoot it, and let the velocity and group curves show you the best charge. [Charge workup guide](/guide/my-ammo/#25-charge-workup-load-development)
+  </Card>
+  <Card title="Reloading journal" icon="open-book">
+    ![Journal: lots with numbers, dates, loads, quantities and rounds remaining](/images/highlight-journal.png)
+    Log every pressing session. Each lot gets its own number, and rounds remaining stay up to date as you shoot. [Journal guide](/guide/journal/)
+  </Card>
+  <Card title="Ammo box labels" icon="document">
+    ![Label preview with lot, components and charge on an Avery sheet layout](/images/highlight-label.png)
+    Print a label for every box, filled in from the lot, so every box on your shelf traces back to it. [Lot label guide](/guide/journal/#53-printing-a-lot-label)
+  </Card>
+  <Card title="Range log with chronograph import" icon="list-format">
+    ![New range session with firearm, distance, lots fired and velocity fields](/images/highlight-range-log.png)
+    Log the firearm, distance and lots you shot. Paste your shot string or import it straight from a Garmin Xero, and get average, ES and SD. [Range log guide](/guide/range-log/)
+  </Card>
+  <Card title="Target analysis" icon="star">
+    ![Two colour-coded groups marked on a target photo with a statistics table](/images/highlight-targets.png)
+    Mark the impacts on a target photo, or let the app find them, and get extreme spread, mean radius, CEP50 and offsets. [Targets guide](/guide/targets/)
+  </Card>
+  <Card title="Compare loads" icon="bars">
+    ![Every load ranked with bars for velocity, SD and group size](/images/highlight-performance.png)
+    Compare every load you've fired side by side, and pick the one worth pressing again. [Performance guide](/guide/performance/)
+  </Card>
+  <Card title="Cost and break-even" icon="rocket">
+    ![Cost and savings tiles above a cumulative cost chart](/images/highlight-cost.png)
+    See the cost per round, how much you've saved against factory ammo, and when reloading pays for your equipment. [Cost guide](/guide/cost-analysis/)
+  </Card>
+</CardGrid>
+
+## Questions
+
+**Do I need an account?**
+No. Open the web app and start, or install the desktop app. There is nothing to sign up for.
+
+**Where is my data stored?**
+On your device. The web app keeps your data in your browser and does not upload it. Use [import and export](/guide/import-export/) to back it up.
+
+**Can I move my data between the web and desktop apps?**
+Yes. Both use the same export format for loads, components, journal, range log, firearms and targets.
+
+**Which chronographs can I import from?**
+You can paste a shot string from any chronograph. A Garmin Xero plugged in over USB imports directly in the desktop app, and in Chrome or Edge. See the [range log guide](/guide/range-log/#61-logging-a-range-session).
+
+**Does it handle shotshells?**
+Yes. Shotshell loads use hulls, wads, shot and slugs as components. See [shotshells](/guide/my-ammo/#26-shotshells).
+
+**Can I use the load data shown in the screenshots?**
+No. Example charges are for illustration only. Always build loads from published data from powder and bullet makers or a reloading manual. Read the [safety notice](/guide/safety/).
+
+## Get started
+
+<CardGrid>
+  <LinkCard title="Try it in your browser" description="Start right away. No account, nothing to install." href="https://fmalpartida.github.io/reloading-tracker/" />
+  <LinkCard title="Download for desktop" description="Windows, macOS and Linux builds on GitHub Releases." href="https://github.com/fmalpartida/reloading-tracker/releases/latest" />
+  <LinkCard title="Read the user guide" description="Every tab explained, step by step." href="/guide/overview/" />
+  <LinkCard title="Ask a question or suggest a feature" description="Join the discussion on GitHub." href="https://github.com/fmalpartida/reloading-tracker/discussions" />
+</CardGrid>
+
+If Reloading Tracker has saved you time at the bench or replaced a spreadsheet, you can support new features by [buying a coffee with PayPal](https://paypal.me/pacomalpartida).

@@ -1,0 +1,24 @@
+/* Match the app's blue accent. */
+:root {
+  --sl-color-accent-low: #0b2447;
+  --sl-color-accent: #2f7de1;
+  --sl-color-accent-high: #a9cbf5;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #d4e5fb;
+  --sl-color-accent: #1f6fd6;
+  --sl-color-accent-high: #0d3a75;
+}
+
+/* Keep the hero logo app-icon sized. */
+.hero > img,
+.hero > .hero-html {
+  max-width: 14rem;
+  justify-self: center;
+}
+
+/* Screenshots inside feature cards. */
+.card img {
+  border-radius: 0.5rem;
+  margin-block: 0.5rem 0.75rem;
+}

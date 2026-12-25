@@ -1,0 +1,63 @@
+name: Build and deploy site
+
+# Rebuilds the site from the reloading-tracker README.
+# Runs on every push here, once a day to pick up README changes, and on demand
+# from the Actions tab (Run workflow).
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the guide (README and images)
+        uses: actions/checkout@v4
+        with:
+          repository: fmalpartida/reloading-tracker
+          ref: main
+          path: guide-src
+          sparse-checkout: |
+            README.md
+            images
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          GUIDE_DIR: guide-src
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
